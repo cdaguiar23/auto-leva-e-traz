@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Leva & Traz Auto",
+    "slug": "leva-e-traz-auto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "android": {
+      "package": "com.levaetraz.auto",
+      "versionCode": 1
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
